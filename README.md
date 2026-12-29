@@ -6,6 +6,11 @@
 </p>
 
 <p align="center">
+  🌐 <strong>LIVE PORTFOLIO:</strong>
+  <a href="https://yasmeenkj.github.io/yasmeen-portfolio/">Visit My Website ↗</a>
+</p>
+
+<p align="center">
   <strong>Exploring Artificial Intelligence. Building Intelligent Solutions. Creating Meaningful Experiences.</strong>
 </p>
 
@@ -40,7 +45,7 @@ My goal is to grow as an **AI/ML Engineer** and contribute to meaningful technol
 
 ## 🛠️ Technologies & Tools
 
-<p>
+<p align="left">
   <img src="https://skillicons.dev/icons?i=python,fastapi,html,css,js,postgres,sqlite,git,github,vscode&theme=dark" />
 </p>
 
@@ -89,7 +94,7 @@ A Python-based application to organize internship opportunities, track applicati
 
 ## 🌌 Let's Connect
 
-<p>
+<p align="left">
   <a href="https://github.com/Yasmeenkj">
     <img src="https://img.shields.io/badge/GitHub-Yasmeenkj-181717?style=for-the-badge&logo=github" />
   </a>
