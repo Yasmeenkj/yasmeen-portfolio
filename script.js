@@ -1,12 +1,10 @@
 
-/* ==========================================
-   YASMEEN PORTFOLIO — INTERACTIONS
-   ========================================== */
-
-// YOUR REAL CONTACT EMAIL
-const recipientEmail = "kjyasmeen@gmail.com";
+/* =========================================
+   YASMEEN PORTFOLIO - JAVASCRIPT
+========================================= */
 
 // MOBILE NAVIGATION
+
 const menuBtn = document.getElementById("menuBtn");
 const navLinks = document.getElementById("navLinks");
 
@@ -27,26 +25,25 @@ if (menuBtn && navLinks) {
     });
 }
 
+
 // SCROLL REVEAL ANIMATION
+
 const revealElements = document.querySelectorAll(".reveal");
 
 if ("IntersectionObserver" in window) {
-    const revealObserver = new IntersectionObserver(
-        (entries, observer) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add("active");
-                    observer.unobserve(entry.target);
-                }
-            });
-        },
-        {
-            threshold: 0.12
-        }
-    );
+    const observer = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("active");
+                observer.unobserve(entry.target);
+            }
+        });
+    }, {
+        threshold: 0.12
+    });
 
     revealElements.forEach(element => {
-        revealObserver.observe(element);
+        observer.observe(element);
     });
 } else {
     revealElements.forEach(element => {
@@ -54,9 +51,13 @@ if ("IntersectionObserver" in window) {
     });
 }
 
+
 // CONTACT FORM
+
 const contactForm = document.getElementById("contact-form");
 const formStatus = document.getElementById("form-status");
+
+const recipientEmail = "kjyasmeen@gmail.com";
 
 if (contactForm) {
     contactForm.addEventListener("submit", function(event) {
@@ -67,23 +68,15 @@ if (contactForm) {
         const message = document.getElementById("message").value.trim();
 
         if (!name || !email || !message) {
-            formStatus.textContent = "Please complete all fields.";
-            return;
-        }
-
-        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
-        if (!emailPattern.test(email)) {
-            formStatus.textContent = "Please enter a valid email address.";
+            formStatus.textContent = "Please fill in all the fields.";
             return;
         }
 
         const subject = encodeURIComponent(
-            `Portfolio enquiry from ${name}`
+            `Portfolio Contact Message from ${name}`
         );
 
         const body = encodeURIComponent(
-            `Hello Yasmeen,\n\n` +
             `Name: ${name}\n` +
             `Email: ${email}\n\n` +
             `Message:\n${message}`
@@ -92,17 +85,18 @@ if (contactForm) {
         const mailtoLink =
             `mailto:${recipientEmail}?subject=${subject}&body=${body}`;
 
-        formStatus.textContent =
-            "Opening your email application...";
+        formStatus.textContent = "Opening your email application...";
 
         window.location.href = mailtoLink;
     });
 }
 
+
 // FOOTER YEAR
+
 const copyright = document.querySelector(".copyright");
 
 if (copyright) {
     copyright.textContent =
-        `© ${new Date().getFullYear()} Yasmeen. All rights reserved.`;
+        `© ${new Date().getFullYear()} Yasmeen. All Rights Reserved.`;
 }
