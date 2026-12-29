@@ -4,13 +4,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#090D0B">
-
-    <title>Yasmeen | AI & Technology Portfolio</title>
+    <meta name="theme-color" content="#f7f6f2">
+    <meta name="description" content="Yasmeen — Aspiring AI/ML Engineer building intelligent applications with Generative AI, RAG and Python.">
+    <title>Yasmeen — AI/ML Engineer Portfolio</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
@@ -18,534 +18,399 @@
 
 <body>
 
-    <div class="ambient ambient-one"></div>
-    <div class="ambient ambient-two"></div>
+<header class="navbar">
+    <a href="#home" class="logo">Y<span>.</span></a>
 
-    <!-- NAVIGATION -->
-    <header class="navbar">
-        <a href="#home" class="logo">Y<span>.</span></a>
+    <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Expertise</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+    </nav>
 
-        <nav class="nav-links" id="navLinks">
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#education">Education</a>
-        </nav>
+    <a href="#contact" class="nav-cta">Let's talk <span>↗</span></a>
 
-        <a href="#contact" class="nav-cta">
-            Let's Connect <span>↗</span>
-        </a>
+    <button class="menu-btn" id="menuBtn"
+        aria-label="Toggle navigation"
+        aria-expanded="false">☰</button>
+</header>
 
-        <button class="menu-btn" id="menuBtn"
-            aria-label="Toggle navigation"
-            aria-expanded="false">
-            ☰
-        </button>
-    </header>
+<main>
 
-    <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-content reveal">
+            <div class="hero-topline">
+                <span class="availability-dot"></span>
+                AVAILABLE FOR INTERNSHIPS & OPPORTUNITIES
+            </div>
 
-        <!-- HERO SECTION - NO IMAGE -->
-        <section class="hero hero-no-image" id="home">
+            <p class="eyebrow">HELLO, I'M YASMEEN — IT STUDENT</p>
 
-            <div class="hero-content reveal">
+            <h1>
+                I build at the<br>
+                intersection of<br>
+                <span>AI & imagination.</span>
+            </h1>
 
-                <div class="availability">
-                    <span class="status-dot"></span>
-                    OPEN TO OPPORTUNITIES
-                </div>
-
-                <p class="eyebrow">HELLO, I'M YASMEEN</p>
-
-                <h1>
-                    Creating<br>
-                    <span>Intelligent</span><br>
-                    Experiences.
-                </h1>
-
-                <h2>
-                    Aspiring AI Engineer
-                    <span class="gold-divider">|</span>
-                    IT Student
-                </h2>
-
+            <div class="hero-bottom">
                 <p class="hero-description">
-                    I'm a B.Tech Information Technology student
-                    passionate about Artificial Intelligence,
-                    Generative AI, Web Development and building
-                    innovative digital solutions.
+                    Aspiring AI/ML Engineer passionate about Generative AI,
+                    intelligent agents and building practical technology
+                    that makes a difference.
                 </p>
 
                 <div class="hero-actions">
-                    <a href="#projects" class="gold-button">
-                        Explore My Work ↗
-                    </a>
-
-                    <a href="#contact" class="outline-button">
-                        Get In Touch
-                    </a>
+                    <a href="#projects" class="primary-button">Explore my work ↗</a>
+                    <a href="#contact" class="secondary-button">Get in touch</a>
                 </div>
-
-                <div class="hero-socials">
-                    <a href="https://github.com/"
-                       target="_blank"
-                       rel="noopener noreferrer">GitHub ↗</a>
-
-                    <span></span>
-
-                    <a href="https://linkedin.com/"
-                       target="_blank"
-                       rel="noopener noreferrer">LinkedIn ↗</a>
-                </div>
-
             </div>
 
-        </section>
-
-        <!-- MARQUEE -->
-        <div class="marquee">
-            <div class="marquee-track">
-                <span>ARTIFICIAL INTELLIGENCE ✦</span>
-                <span>GENERATIVE AI ✦</span>
-                <span>WEB DEVELOPMENT ✦</span>
-                <span>DATA ANALYTICS ✦</span>
-                <span>AI AGENTS ✦</span>
-
-                <span>ARTIFICIAL INTELLIGENCE ✦</span>
-                <span>GENERATIVE AI ✦</span>
-                <span>WEB DEVELOPMENT ✦</span>
-                <span>DATA ANALYTICS ✦</span>
-                <span>AI AGENTS ✦</span>
+            <div class="hero-meta">
+                <span>BASED IN INDIA</span>
+                <span>·</span>
+                <span>PYTHON · GENERATIVE AI · RAG</span>
+                <span class="hero-scroll">SCROLL TO EXPLORE ↓</span>
             </div>
         </div>
 
-        <!-- ABOUT -->
-        <section class="section about-section" id="about">
-
-            <div class="section-label">
-                <span>01</span> — ABOUT ME
-            </div>
-
-            <div class="about-layout">
-
-                <div class="about-title reveal">
-                    <h2>
-                        Get to Know<br>
-                        <span>Me.</span>
-                    </h2>
-                </div>
-
-                <div class="about-description reveal">
-
-                    <p>
-                        I'm a B.Tech Information Technology student
-                        with a strong interest in technology and
-                        innovation. I enjoy exploring how Artificial
-                        Intelligence can solve real-world problems.
-                    </p>
-
-                    <p>
-                        My interests include Generative AI, AI Agents,
-                        Data Analytics, UI/UX Design and Web Development.
-                        I'm continuously improving my knowledge and
-                        working towards becoming a professional
-                        AI Engineer.
-                    </p>
-
-                    <p>
-                        I enjoy learning new technologies, experimenting
-                        with ideas and developing solutions that combine
-                        creativity with technical knowledge.
-                    </p>
-
-                    <a href="#contact" class="text-link">
-                        Let's build something meaningful ↗
-                    </a>
-
-                </div>
-
-            </div>
-
-            <div class="stats-grid">
-
-                <div class="stat-box">
-                    <h3>10</h3>
-                    <p>AI Project Ideas</p>
-                </div>
-
-                <div class="stat-box">
-                    <h3>IT</h3>
-                    <p>My Field</p>
-                </div>
-
-                <div class="stat-box">
-                    <h3>∞</h3>
-                    <p>Learning Mindset</p>
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- SKILLS -->
-        <section class="section" id="skills">
-
-            <div class="section-label">
-                <span>02</span> — MY EXPERTISE
-            </div>
-
-            <div class="section-heading">
-                <h2>Technical <span>Skills.</span></h2>
-                <p>
-                    The tools and technologies I'm exploring
-                    to turn ideas into reality.
-                </p>
-            </div>
-
-            <div class="skills-grid">
-
-                <div class="skill-card reveal">
-                    <div class="skill-icon">⌘</div>
-                    <h3>Programming</h3>
-                    <p>Python · SQL</p>
-                    <span>01 / DEVELOPMENT</span>
-                </div>
-
-                <div class="skill-card reveal">
-                    <div class="skill-icon">◈</div>
-                    <h3>Web Development</h3>
-                    <p>HTML · CSS · JavaScript · Docker (Basic) · FastAPI</p>
-                    <span>02 / DEVELOPMENT</span>
-                </div>
-
-                <div class="skill-card reveal">
-                    <div class="skill-icon">✧</div>
-                    <h3>Artificial Intelligence</h3>
-                    <p>Generative AI · LLMs · AI Agents</p>
-                    <span>03 / INTELLIGENCE</span>
-                </div>
-
-                <div class="skill-card reveal">
-                    <div class="skill-icon">▤</div>
-                    <h3>Data Analytics</h3>
-                    <p>Data Analysis · Data Visualization · NumPy · Pandas · Matplotlib</p>
-                    <span>04 / ANALYTICS</span>
-                </div>
-
-                <div class="skill-card reveal">
-                    <div class="skill-icon">✎</div>
-                    <h3>UI/UX Design</h3>
-                    <p>Figma · User-Centered Design · Wireframing · High-Fidelity Mockups · Prototyping · Design Systems · Canva</p>
-                    <span>05 / DESIGN</span>
-                </div>
-
-                <div class="skill-card reveal">
-                    <div class="skill-icon">⚙</div>
-                    <h3>AI / ML</h3>
-                    <p>Prompt Engineering · RAG Concepts</p>
-                    <span>06 / INNOVATION</span>
-                </div>
-
-                <div class="skill-card reveal">
-                    <div class="skill-icon">◎</div>
-                    <h3>Computer Vision</h3>
-                    <p>OpenCV · Image Classification · Object Detection (YOLO) · Data Augmentation · Large Image Datasets</p>
-                    <span>07 / TECHNOLOGY</span>
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- PROJECTS -->
-        <section class="section projects-section" id="projects">
-
-            <div class="section-label">
-                <span>03</span> — MY WORK
-            </div>
-
-            <div class="section-heading">
-                <h2>Featured <span>Projects.</span></h2>
-                <p>
-                    Exploring ideas and building intelligent solutions.
-                </p>
-            </div>
-
-            <div class="projects-grid">
-
-                <article class="project-card reveal">
-                    <div class="project-top">
-                        <span>01 / AI APPLICATION</span>
-                        <span class="project-symbol">↗</span>
-                    </div>
-                    <div class="project-icon">▤</div>
-                    <h3>Smart Document Assistant</h3>
-                    <p>
-                        An AI assistant that reads PDF, DOCX and TXT
-                        documents and answers questions using
-                        information from uploaded files.
-                    </p>
-                    <div class="tech-tags">
-                        <span>Python</span><span>LLM</span><span>RAG</span>
-                    </div>
-                </article>
-
-                <article class="project-card reveal">
-                    <div class="project-top">
-                        <span>02 / DATA INTELLIGENCE</span>
-                        <span class="project-symbol">↗</span>
-                    </div>
-                    <div class="project-icon">▥</div>
-                    <h3>AI Data Analyst</h3>
-                    <p>
-                        Upload spreadsheets and ask questions in
-                        plain English to generate data insights,
-                        charts and answers.
-                    </p>
-                    <div class="tech-tags">
-                        <span>Python</span><span>Pandas</span><span>SQL</span>
-                    </div>
-                </article>
-
-                <article class="project-card reveal">
-                    <div class="project-top">
-                        <span>03 / MACHINE LEARNING</span>
-                        <span class="project-symbol">↗</span>
-                    </div>
-                    <div class="project-icon">◉</div>
-                    <h3>Custom Trained AI Model</h3>
-                    <p>
-                        A specialized AI model designed to perform
-                        a particular task, such as automatically
-                        answering customer questions.
-                    </p>
-                    <div class="tech-tags">
-                        <span>Python</span><span>Machine Learning</span><span>NLP</span>
-                    </div>
-                </article>
-
-                <article class="project-card reveal">
-                    <div class="project-top">
-                        <span>04 / AI APPLICATION</span>
-                        <span class="project-symbol">↗</span>
-                    </div>
-                    <div class="project-icon">◇</div>
-                    <h3>Full AI-Powered App</h3>
-                    <p>
-                        A complete AI application featuring user
-                        authentication, login, dashboard and
-                        intelligent functionality.
-                    </p>
-                    <div class="tech-tags">
-                        <span>Python</span><span>React</span><span>API</span>
-                    </div>
-                </article>
-
-                <article class="project-card reveal">
-                    <div class="project-top">
-                        <span>05 / PROMPT ENGINEERING</span>
-                        <span class="project-symbol">↗</span>
-                    </div>
-                    <div class="project-icon">✧</div>
-                    <h3>Smarter Prompt System</h3>
-                    <p>
-                        Organizes documents and extracts important
-                        information before sending optimized
-                        prompts to AI models.
-                    </p>
-                    <div class="tech-tags">
-                        <span>Python</span><span>LLM</span><span>NLP</span>
-                    </div>
-                </article>
-
-                <article class="project-card reveal">
-                    <div class="project-top">
-                        <span>06 / INDUSTRY AI</span>
-                        <span class="project-symbol">↗</span>
-                    </div>
-                    <div class="project-icon">✚</div>
-                    <h3>Industry-Specific AI Helper</h3>
-                    <p>
-                        An AI assistant designed to solve a
-                        particular problem in an industry such
-                        as healthcare or finance.
-                    </p>
-                    <div class="tech-tags">
-                        <span>Generative AI</span><span>Python</span><span>RAG</span>
-                    </div>
-                </article>
-
-                <article class="project-card reveal">
-                    <div class="project-top">
-                        <span>07 / VOICE TECHNOLOGY</span>
-                        <span class="project-symbol">↗</span>
-                    </div>
-                    <div class="project-icon">◖</div>
-                    <h3>AI Voice Agent</h3>
-                    <p>
-                        An intelligent voice assistant that
-                        understands calls and voice messages
-                        and responds naturally.
-                    </p>
-                    <div class="tech-tags">
-                        <span>Python</span><span>Speech Recognition</span><span>NLP</span>
-                    </div>
-                </article>
-
-                <article class="project-card reveal">
-                    <div class="project-top">
-                        <span>08 / MULTI-AGENT AI</span>
-                        <span class="project-symbol">↗</span>
-                    </div>
-                    <div class="project-icon">⌘</div>
-                    <h3>Agent Orchestration System</h3>
-                    <p>
-                        A multi-agent system where AI agents
-                        collaborate, use tools, remember context
-                        and hand over tasks to humans when needed.
-                    </p>
-                    <div class="tech-tags">
-                        <span>LangGraph</span><span>Python</span><span>PostgreSQL</span>
-                    </div>
-                </article>
-
-                <article class="project-card reveal">
-                    <div class="project-top">
-                        <span>09 / LLM INFRASTRUCTURE</span>
-                        <span class="project-symbol">↗</span>
-                    </div>
-                    <div class="project-icon">◎</div>
-                    <h3>LLM Gateway with Fallback Routing</h3>
-                    <p>
-                        A centralized gateway that manages
-                        AI model requests, rate limits and
-                        automatic provider switching.
-                    </p>
-                    <div class="tech-tags">
-                        <span>FastAPI</span><span>Redis</span><span>Grafana</span>
-                    </div>
-                </article>
-
-                <article class="project-card reveal">
-                    <div class="project-top">
-                        <span>10 / RETRIEVAL AI</span>
-                        <span class="project-symbol">↗</span>
-                    </div>
-                    <div class="project-icon">⌕</div>
-                    <h3>RAG Pipeline with Hybrid Search</h3>
-                    <p>
-                        An intelligent question-answering system
-                        that searches internal documents and
-                        generates answers with supporting citations.
-                    </p>
-                    <div class="tech-tags">
-                        <span>Python</span><span>ChromaDB</span><span>Docker</span>
-                    </div>
-                </article>
-
-            </div>
-
-        </section>
-
-        <!-- EDUCATION -->
-        <section class="section" id="education">
-
-            <div class="section-label">
-                <span>04</span> — EDUCATION
-            </div>
-
-            <div class="section-heading">
-                <h2>My Academic <span>Journey.</span></h2>
-            </div>
-
-            <div class="education-card reveal">
-                <div class="education-icon">✦</div>
-
-                <div>
-                    <span class="education-label">UNDERGRADUATE</span>
-                    <h3>B.Tech — Information Technology</h3>
-                    <p>
-                        Building a foundation in computer science,
-                        programming and emerging technologies.
-                    </p>
-                </div>
-            </div>
-
-        </section>
-
-        <!-- CONTACT -->
-        <section class="section contact-section" id="contact">
-
-            <div class="section-label">
-                <span>05</span> — CONTACT
-            </div>
-
-            <div class="contact-layout">
-
-                <div class="contact-intro reveal">
-
-                    <h2>
-                        Have an idea?<br>
-                        Let's make it <span>real.</span>
-                    </h2>
-
-                    <p>
-                        I'm always interested in connecting,
-                        learning and exploring new opportunities.
-                        Feel free to reach out.
-                    </p>
-
-                    <a href="mailto:your-email@example.com"
-                       class="text-link">
-                        your-email@example.com ↗
-                    </a>
-
-                </div>
-
-                <form id="contact-form" class="contact-form reveal">
-
-                    <label for="name">YOUR NAME</label>
-                    <input type="text" id="name"
-                        placeholder="Enter your name" required>
-
-                    <label for="email">YOUR EMAIL</label>
-                    <input type="email" id="email"
-                        placeholder="Enter your email" required>
-
-                    <label for="message">YOUR MESSAGE</label>
-                    <textarea id="message" rows="5"
-                        placeholder="Tell me about your idea..."
-                        required></textarea>
-
-                    <button type="submit" class="gold-button">
-                        Send Message ↗
-                    </button>
-
-                    <p id="form-status" aria-live="polite"></p>
-
-                </form>
-
-            </div>
-
-        </section>
-
-    </main>
-
-    <!-- FOOTER -->
-    <footer>
-
-        <a href="#home" class="logo">Y<span>.</span></a>
-
-        <p>Designed with creativity. Built with curiosity.</p>
-
-        <p class="copyright">
-            © 2026 Yasmeen. All Rights Reserved.
+        <div class="hero-index" aria-hidden="true">
+            <span>PORTFOLIO</span>
+            <strong>2026</strong>
+        </div>
+    </section>
+
+    <!-- INTRO STRIP -->
+    <section class="intro-strip">
+        <p>
+            CURIOUS BY NATURE <span>✳</span>
+            BUILDER BY CHOICE <span>✳</span>
+            ALWAYS LEARNING <span>✳</span>
+            THINKING IN SYSTEMS <span>✳</span>
         </p>
+    </section>
 
-        <a href="#home" class="back-top">BACK TO TOP ↑</a>
+    <!-- ABOUT -->
+    <section class="section about-section" id="about">
+        <div class="section-kicker">
+            <span>01</span>
+            <span>THE PERSON BEHIND THE CODE</span>
+        </div>
 
-    </footer>
+        <div class="about-grid">
+            <div class="about-heading reveal">
+                <p class="eyebrow">A LITTLE ABOUT ME</p>
+                <h2>Technology<br>with <em>purpose.</em></h2>
+            </div>
+
+            <div class="about-copy reveal">
+                <p class="large-copy">
+                    I'm Yasmeen, a B.Tech Information Technology student
+                    interested in creating intelligent and useful digital
+                    experiences.
+                </p>
+
+                <p>
+                    My journey is focused on Artificial Intelligence,
+                    Machine Learning and Generative AI. I enjoy exploring
+                    how language models, retrieval systems and automation
+                    can solve real-world problems.
+                </p>
+
+                <p>
+                    I learn by building. From document intelligence to
+                    AI-powered customer support, I enjoy turning concepts
+                    into working applications and improving them through
+                    experimentation.
+                </p>
+
+                <a href="#contact" class="inline-link">Let's connect <span>↗</span></a>
+            </div>
+        </div>
+
+        <div class="about-facts">
+            <div class="fact">
+                <span class="fact-number">01</span>
+                <strong>AI & ML</strong>
+                <p>My primary direction</p>
+            </div>
+            <div class="fact">
+                <span class="fact-number">02</span>
+                <strong>Build to learn</strong>
+                <p>My approach to technology</p>
+            </div>
+            <div class="fact">
+                <span class="fact-number">03</span>
+                <strong>Always curious</strong>
+                <p>My everyday mindset</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERTISE -->
+    <section class="section skills-section" id="skills">
+        <div class="section-kicker">
+            <span>02</span>
+            <span>WHAT I WORK WITH</span>
+        </div>
+
+        <div class="section-title-row">
+            <div>
+                <p class="eyebrow">MY TOOLKIT</p>
+                <h2>Areas of <em>interest.</em></h2>
+            </div>
+            <p class="section-note">
+                Technologies and disciplines I'm exploring
+                through learning and hands-on projects.
+            </p>
+        </div>
+
+        <div class="skills-grid">
+            <article class="skill-card reveal">
+                <span class="skill-number">01</span>
+                <div class="skill-symbol">⌘</div>
+                <h3>Programming</h3>
+                <p>Python · SQL</p>
+            </article>
+
+            <article class="skill-card reveal">
+                <span class="skill-number">02</span>
+                <div class="skill-symbol">◈</div>
+                <h3>Generative AI</h3>
+                <p>LLMs · Prompt Engineering · Ollama</p>
+            </article>
+
+            <article class="skill-card reveal">
+                <span class="skill-number">03</span>
+                <div class="skill-symbol">⌕</div>
+                <h3>RAG & AI Agents</h3>
+                <p>LangChain · LangGraph · ChromaDB</p>
+            </article>
+
+            <article class="skill-card reveal">
+                <span class="skill-number">04</span>
+                <div class="skill-symbol">▤</div>
+                <h3>Backend Development</h3>
+                <p>FastAPI · SQLAlchemy · PostgreSQL</p>
+            </article>
+
+            <article class="skill-card reveal">
+                <span class="skill-number">05</span>
+                <div class="skill-symbol">◫</div>
+                <h3>Data Analytics</h3>
+                <p>Pandas · NumPy · Matplotlib</p>
+            </article>
+
+            <article class="skill-card reveal">
+                <span class="skill-number">06</span>
+                <div class="skill-symbol">✳</div>
+                <h3>Design & Frontend</h3>
+                <p>HTML · CSS · JavaScript · Figma</p>
+            </article>
+        </div>
+
+        <div class="tool-line">
+            <span>ALSO EXPLORING</span>
+            <p>Git & GitHub / SQLite / OpenCV / YOLO / Docker Basics</p>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section projects-section" id="projects">
+        <div class="section-kicker">
+            <span>03</span>
+            <span>SELECTED WORK</span>
+        </div>
+
+        <div class="section-title-row">
+            <div>
+                <p class="eyebrow">THINGS I'VE BUILT</p>
+                <h2>Ideas into <em>reality.</em></h2>
+            </div>
+            <p class="section-note">
+                A selection of practical projects exploring
+                intelligent systems and useful applications.
+            </p>
+        </div>
+
+        <div class="projects-list">
+
+            <article class="project-card reveal">
+                <div class="project-number">01</div>
+                <div class="project-content">
+                    <div class="project-category">AI · CUSTOMER SUPPORT · RAG</div>
+                    <h3>SupportPilot AI</h3>
+                    <p>
+                        An AI-powered customer support platform that
+                        classifies tickets, analyzes sentiment, assigns
+                        priority and generates contextual responses using
+                        knowledge retrieval.
+                    </p>
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>FastAPI</span>
+                        <span>PostgreSQL</span>
+                        <span>Ollama</span>
+                        <span>LangGraph</span>
+                        <span>ChromaDB</span>
+                    </div>
+                    <a href="https://github.com/Yasmeenkj/SupportPilot-AI"
+                       target="_blank" rel="noopener noreferrer"
+                       class="project-link">Explore repository ↗</a>
+                </div>
+                <div class="project-aside">AI<br>01</div>
+            </article>
+
+            <article class="project-card reveal">
+                <div class="project-number">02</div>
+                <div class="project-content">
+                    <div class="project-category">GENERATIVE AI · DOCUMENT INTELLIGENCE</div>
+                    <h3>DocuMind</h3>
+                    <p>
+                        A smart document assistant that lets users upload
+                        PDF, DOCX and TXT files and ask questions grounded
+                        in their document content through Retrieval-Augmented
+                        Generation.
+                    </p>
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>FastAPI</span>
+                        <span>ChromaDB</span>
+                        <span>Ollama</span>
+                        <span>Qwen 2.5</span>
+                        <span>Nomic Embeddings</span>
+                    </div>
+                    <a href="https://github.com/Yasmeenkj/DocuMind-Smart-Document-Assistant"
+                       target="_blank" rel="noopener noreferrer"
+                       class="project-link">Explore repository ↗</a>
+                </div>
+                <div class="project-aside">RAG<br>02</div>
+            </article>
+
+            <article class="project-card reveal">
+                <div class="project-number">03</div>
+                <div class="project-content">
+                    <div class="project-category">PYTHON · PRODUCTIVITY · WEB APP</div>
+                    <h3>Internship Application Tracker</h3>
+                    <p>
+                        A web-based application to organize internship
+                        opportunities, track application statuses,
+                        manage follow-ups and export application records.
+                    </p>
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>SQLite</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                    <a href="https://github.com/Yasmeenkj/Internship-Application-Tracker"
+                       target="_blank" rel="noopener noreferrer"
+                       class="project-link">Explore repository ↗</a>
+                </div>
+                <div class="project-aside">WEB<br>03</div>
+            </article>
+
+        </div>
+
+        <a href="https://github.com/Yasmeenkj"
+           target="_blank" rel="noopener noreferrer"
+           class="all-projects-link">
+            More on GitHub <span>↗</span>
+        </a>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section education-section" id="education">
+        <div class="section-kicker">
+            <span>04</span>
+            <span>EDUCATION</span>
+        </div>
+
+        <div class="education-layout">
+            <div>
+                <p class="eyebrow">MY FOUNDATION</p>
+                <h2>Learning is<br>the <em>journey.</em></h2>
+            </div>
+
+            <article class="education-card reveal">
+                <span class="education-date">UNDERGRADUATE</span>
+                <h3>Bachelor of Technology</h3>
+                <p class="education-field">Information Technology</p>
+                <p>
+                    Building a foundation in programming, computer science,
+                    software development and emerging technologies.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+        <div class="section-kicker">
+            <span>05</span>
+            <span>LET'S CONNECT</span>
+        </div>
+
+        <div class="contact-layout">
+            <div class="contact-intro reveal">
+                <p class="eyebrow">HAVE A PROJECT OR OPPORTUNITY?</p>
+                <h2>Let's create<br>something <em>meaningful.</em></h2>
+                <p class="contact-description">
+                    Interested in internships, collaborations or
+                    conversations about AI and technology?
+                    I'd love to hear from you.
+                </p>
+
+                <div class="contact-email-label">WRITE TO ME</div>
+                <a class="contact-email" href="mailto:kjyasmeen@gmail.com">
+                    kjyasmeen@gmail.com <span>↗</span>
+                </a>
+
+                <div class="contact-socials">
+                    <a href="https://github.com/Yasmeenkj"
+                       target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                    <a href="mailto:kjyasmeen@gmail.com">Email ↗</a>
+                </div>
+            </div>
+
+            <form id="contact-form" class="contact-form reveal">
+                <div class="form-heading">
+                    <span>01 / SEND A MESSAGE</span>
+                    <p>I'll be glad to hear from you.</p>
+                </div>
+
+                <label for="name">YOUR NAME</label>
+                <input type="text" id="name"
+                    placeholder="Your name" required>
+
+                <label for="email">YOUR EMAIL</label>
+                <input type="email" id="email"
+                    placeholder="you@example.com" required>
+
+                <label for="message">YOUR MESSAGE</label>
+                <textarea id="message" rows="5"
+                    placeholder="Tell me what you have in mind..."
+                    required></textarea>
+
+                <button type="submit" class="primary-button">
+                    Send message <span>↗</span>
+                </button>
+
+                <p id="form-status" aria-live="polite"></p>
+            </form>
+        </div>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <a href="#home" class="logo">Y<span>.</span></a>
+    <p>Thoughtfully built. Continuously evolving.</p>
+    <p class="copyright">© 2026 Yasmeen. All rights reserved.</p>
+    <a href="#home" class="back-top">BACK TO TOP ↑</a>
+</footer>
 
 </body>
 </html>
